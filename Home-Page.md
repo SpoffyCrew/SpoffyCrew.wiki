@@ -1,4 +1,4 @@
-:rocket: Welcome to the Spoffy wiki!
+# :rocket: List of all public commands on Spoffy!
 
 > :musical_note: Music
 - /play
