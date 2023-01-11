@@ -105,3 +105,13 @@
   - Sell an item
 - /daily
   - Get your daily reward
+
+> 👋 Welcome Message
+- /welcomesetup
+  - Setup the welcome
+- /welcomeedit
+  - Edit the welcome message
+- /deletewelcomesetup
+  - Delete the welcome system
+- /welcomepreview
+  - Preview the welcome message
