@@ -1,0 +1,3 @@
+- Invite: ‌https://spoffy.it/invite
+- Support: ‌https://spoffy.it/support
+- Vote: ‌https://spoffy.it/vote
