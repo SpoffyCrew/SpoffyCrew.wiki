@@ -87,7 +87,21 @@
   - Displays the Duels statistics of a player
 
 > 💰 Economy
-- /
-  -
-- /
-  -
+- /howtoearn
+  - How to earn money
+- /balance
+  - Check your balance
+- /checkbalance
+  - Look at someone else's balance
+- /pay
+  - Pay a user
+- /shop
+  - Buy items from the shop
+- /inventory
+  - Check your inventory
+- /buy
+  - Check your inventory
+- /sell
+  - Sell an item
+- /daily
+  - Get your daily reward
