@@ -1,4 +1,4 @@
-# :rocket: List of all public commands on Spoffy!
+# 🚀 List of all public commands on Spoffy!
 
 > :musical_note: Music
 - /play
