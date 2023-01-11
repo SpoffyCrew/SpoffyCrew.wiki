@@ -1,0 +1,1 @@
+Welcome to the Spoffy's Wiki! You can find all commands in the Commands page
